@@ -3,11 +3,9 @@
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
 ## Users
-* A user that is not logged in may log in
+* A user that is not logged in may log in, or sign up.  A logged in user may log out.
     * `POST /api/sesssion`
-* A user that is not logged in may sign up
     * `POST /api/users`
-* A logged in user may log out
     * `DELETE /api/session`
 
 ## Coffees
