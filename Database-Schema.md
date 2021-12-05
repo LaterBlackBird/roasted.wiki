@@ -32,4 +32,4 @@
 * `userId` references `users` table
 * `drinkId` references `coffeess` table
 
-![database schema](https://imgur.com/Ukxqcyx)
+![database schema](https://i.imgur.com/Ukxqcyx.png)
