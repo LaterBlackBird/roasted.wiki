@@ -30,6 +30,6 @@
 |  createdAt  	|  datetime 	|        not null       	|
 |  updatedAt  	|  datetime 	|        not null       	|
 * `userId` references `users` table
-* `drinkId` references `coffeess` table
+* `drinkId` references `coffees` table
 
 ![database schema](https://i.imgur.com/Ukxqcyx.png)
