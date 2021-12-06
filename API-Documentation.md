@@ -10,7 +10,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Coffees
 * A logged in user may create a new coffee, and update, or delete those coffees created by that user.  A logged in user can review all created coffees.
-    * `POST /api/coffees/:id`
+    * `POST /api/coffees`
     * `PUT /api/coffees/:id`
     * `DELETE /api/coffees/:id`
     * `GET /api/coffees`
