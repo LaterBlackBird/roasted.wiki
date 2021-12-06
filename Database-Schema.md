@@ -14,7 +14,7 @@
 |:-----------:	|:---------:	|:---------------------:	|
 |      id     	|  integer  	| not null, primary key 	|
 |    userId   	|  integer  	| not null, foreign key 	|
-|     name    	|   string  	|        not null       	|
+|     name    	|  varchar  	|        not null       	|
 | description 	|    text   	|        not null       	|
 |   imageUrl  	|  varchar  	|        not null       	|
 |  createdAt  	|  datetime 	|        not null       	|
