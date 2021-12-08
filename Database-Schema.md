@@ -26,10 +26,11 @@
 |:-----------:	|:---------:	|:---------------------:	|
 |      id     	|  integer  	| not null, primary key 	|
 |    userId   	|  integer  	| not null, foreign key 	|
-|   drinkId   	|   string  	| not null, foreign key 	|
+|   drinkId   	|  integer  	| not null, foreign key 	|
+|   location   	|  varchar  	|        not null 	        |
 |  createdAt  	|  datetime 	|        not null       	|
 |  updatedAt  	|  datetime 	|        not null       	|
 * `userId` references `users` table
 * `drinkId` references `coffees` table
 
-![database schema](https://i.imgur.com/Ukxqcyx.png)
+![database schema](https://res.cloudinary.com/dd1ndszow/image/upload/v1638989386/DB_Schema_211208_rsjpfy.png)
