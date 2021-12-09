@@ -33,4 +33,15 @@
 * `userId` references `users` table
 * `drinkId` references `coffees` table
 
-![database schema](https://res.cloudinary.com/dd1ndszow/image/upload/v1638989386/DB_Schema_211208_rsjpfy.png)
+| column name 	| data type 	|        details        	|
+|:-----------:	|:---------:	|:---------------------:	|
+|      id     	|  integer  	| not null, primary key 	|
+|    userId   	|  integer  	| not null, foreign key 	|
+|  checkinId  	|  integer  	| not null, foreign key 	|
+|   comment   	|    text   	|        not null       	|
+|  createdAt  	|  datetime 	|        not null       	|
+|  updatedAt  	|  datetime 	|        not null       	|
+* `userId` references `users` table
+* `checkinId` references `checkins` table
+
+![database schema](https://res.cloudinary.com/dd1ndszow/image/upload/v1639066884/DB_Schema_211209_u54alw.png)
