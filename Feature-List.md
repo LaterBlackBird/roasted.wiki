@@ -21,3 +21,13 @@
 * Check-in showing what coffee shop they are located at.
 * See a feed of the most recent check-ins made by themselves and other users.
 
+## 5. Comments on Check-ins
+### Logged in users can:
+* See comments that have been made by other users.
+* Create comments on their own or other user's check-ins.
+* Update comments that they have created.
+* Delete comments that they have created.
+### Users that are not logged in:
+* Cannot see comments, or create new ones.
+
+
