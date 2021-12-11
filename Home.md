@@ -11,3 +11,10 @@ Schema of the PostgresQL database
 ## [API Documentation](https://github.com/LaterBlackBird/roasted/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
+## [Front End Routes](https://github.com/LaterBlackBird/roasted/wiki/Frontend-Routes)
+Customer facing routes
+
+## [React Components](https://github.com/LaterBlackBird/roasted/wiki/React-Components)
+
+## [Redux Store Tree](https://github.com/LaterBlackBird/roasted/wiki/Redux-Store-Tree)
+
