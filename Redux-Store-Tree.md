@@ -1,1 +1,1 @@
-![Redux Store Tree](https://res.cloudinary.com/dd1ndszow/image/upload/v1639264667/Roasted/Documentation/Screenshot_2021-12-11_170343_gv9gwt.png)
+![Redux Store Tree](https://res.cloudinary.com/dd1ndszow/image/upload/v1639264647/Roasted/Documentation/Redux_STore_br4tkq.png)
